@@ -1,0 +1,80 @@
+REPLACE:unlock_power_bloc_principle_slot_3 = {
+	hidden_trigger = {
+		has_dlc_feature = power_bloc_features
+	}
+	# hidden_trigger = {
+	# 	used_principle_slots >= 3
+	# }
+	# used_principle_slots >= 3
+}
+
+REPLACE:unlock_power_bloc_principle_slot_4 = {
+	hidden_trigger = {
+		has_dlc_feature = power_bloc_features
+	}
+	# AND = {
+	# 	power_bloc_rank <= 5
+	# 	num_power_bloc_members >= 50
+	# }
+}
+
+# unlock_power_bloc_principle_slot_5 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_6_principle_slots
+# }
+
+# unlock_power_bloc_principle_slot_6 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_6_principle_slots
+# }
+
+# unlock_power_bloc_principle_slot_7 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_8_principle_slots
+# }
+
+# unlock_power_bloc_principle_slot_8 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_8_principle_slots
+# }
+
+# REPLACE_OR_CREATE:unlock_power_bloc_principle_slot_9 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_10_principle_slots
+# 	c:CHI = this
+# 	AND = {
+# 		power_bloc_rank <= 5
+# 		num_power_bloc_members >= 50
+# 	}
+# }
+
+# unlock_power_bloc_principle_slot_10 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_10_principle_slots
+# }
+
+# unlock_power_bloc_principle_slot_11 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_12_principle_slots
+# }
+
+# unlock_power_bloc_principle_slot_12 = {
+# 	hidden_trigger = {
+# 		has_dlc_feature = power_bloc_features
+# 	}
+# 	has_game_rule = power_bloc_12_principle_slots
+# }

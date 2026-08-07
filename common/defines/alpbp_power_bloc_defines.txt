@@ -1,0 +1,4 @@
+﻿NPowerBlocs = {
+	MAX_PRINCIPLES = 12
+	MAX_MANDATES = 100
+}

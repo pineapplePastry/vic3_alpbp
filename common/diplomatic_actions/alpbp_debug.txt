@@ -1,0 +1,48 @@
+alpbp_debug = {
+	groups = {
+		general
+	}
+
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = no
+
+	selectable = {
+		always = yes
+	}
+
+	potential = {
+		always = yes
+	}
+
+	possible = {
+		is_power_bloc_leader = yes
+	}
+
+	accept_effect = {
+		scope:target_country = {
+			set_variable = {
+				name = power_bloc_mandates_available
+				value = power_bloc.num_mandates
+			}
+			set_variable = {
+				name = principle_levels
+				value = power_bloc.total_used_principle_levels
+			}
+			set_variable = {
+				name = mandate_limit
+				value = power_bloc.power_bloc_max_mandates_rule_value
+			}
+			set_variable = {
+				name = principles_and_mandates
+				value = power_bloc.power_bloc_mandates_plus_principle_levels
+			}
+		}
+	}
+
+	ai = {
+		will_propose = {
+			always = no
+		}
+	}
+}
