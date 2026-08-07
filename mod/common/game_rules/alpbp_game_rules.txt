@@ -1,0 +1,13 @@
+﻿power_bloc_principle_slots = {
+	default = power_bloc_4_principle_slots
+
+	power_bloc_4_principle_slots = {}
+
+	power_bloc_6_principle_slots = {}
+
+	power_bloc_8_principle_slots = {}
+
+	power_bloc_10_principle_slots = {}
+
+	power_bloc_12_principle_slots = {}
+}
