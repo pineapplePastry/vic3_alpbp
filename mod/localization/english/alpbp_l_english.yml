@@ -2,15 +2,15 @@
  # Game Rules
  rule_power_bloc_principle_slots: "Power Bloc Principle Slots"
  setting_power_bloc_4_principle_slots: "4 (Default)"
- setting_power_bloc_4_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 4 [concept_principal] Slots, with an [concept_power_bloc_available_mandate_limit] of 12."
+ setting_power_bloc_4_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 4 [concept_power_bloc_principle] Slots, with an [concept_power_bloc_available_mandate_limit] of 12."
  setting_power_bloc_6_principle_slots: "6"
- setting_power_bloc_6_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 6 [concept_principal] Slots, with an [concept_power_bloc_available_mandate_limit] of 18."
+ setting_power_bloc_6_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 6 [concept_power_bloc_principle] Slots, with an [concept_power_bloc_available_mandate_limit] of 18."
  setting_power_bloc_8_principle_slots: "8"
- setting_power_bloc_8_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 8 [concept_principal] Slots, with an [concept_power_bloc_available_mandate_limit] of 24."
+ setting_power_bloc_8_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 8 [concept_power_bloc_principle] Slots, with an [concept_power_bloc_available_mandate_limit] of 24."
  setting_power_bloc_10_principle_slots: "10"
- setting_power_bloc_10_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 10 [concept_principal] Slots, with an [concept_power_bloc_available_mandate_limit] of 30."
+ setting_power_bloc_10_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 10 [concept_power_bloc_principle] Slots, with an [concept_power_bloc_available_mandate_limit] of 30."
  setting_power_bloc_12_principle_slots: "12"
- setting_power_bloc_12_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 12 [concept_principal] Slots, with an [concept_power_bloc_available_mandate_limit] of 36."
+ setting_power_bloc_12_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] will have 12 [concept_power_bloc_principle] Slots, with an [concept_power_bloc_available_mandate_limit] of 36."
 
  # Tooltips
  POWER_BLOC_MAX_PLAYER_MANDATES: "[concept_power_bloc_available_mandate_limit] reached"

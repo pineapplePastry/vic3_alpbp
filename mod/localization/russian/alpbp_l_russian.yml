@@ -1,0 +1,23 @@
+﻿l_russian:
+ # Правила игры
+ rule_power_bloc_principle_slots: "Ячейки принципов блоков государств"
+ setting_power_bloc_4_principle_slots: "4 (По умолчанию)"
+ setting_power_bloc_4_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] будут иметь 4 ячейки [Concept('concept_power_bloc_principle','принципов')], а [Concept('concept_power_bloc_available_mandate_limit','Лимитом доступных мандатов')] будет 12."
+ setting_power_bloc_6_principle_slots: "6"
+ setting_power_bloc_6_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] будут иметь 6 ячеек [Concept('concept_power_bloc_principle','принципов')], а [Concept('concept_power_bloc_available_mandate_limit','Лимитом доступных мандатов')] будет 18."
+ setting_power_bloc_8_principle_slots: "8"
+ setting_power_bloc_8_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] будут иметь 8 ячеек [Concept('concept_power_bloc_principle','принципов')], а [Concept('concept_power_bloc_available_mandate_limit','Лимитом доступных мандатов')] будет 24."
+ setting_power_bloc_10_principle_slots: "10"
+ setting_power_bloc_10_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] будут иметь 10 ячеек [Concept('concept_power_bloc_principle','принципов')], а [Concept('concept_power_bloc_available_mandate_limit','Лимитом доступных мандатов')] будет 30."
+ setting_power_bloc_12_principle_slots: "12"
+ setting_power_bloc_12_principle_slots_desc: "[Concept('concept_power_bloc','$concept_power_blocs$')] будут иметь 12 ячеек [Concept('concept_power_bloc_principle','принципов')], а [Concept('concept_power_bloc_available_mandate_limit','Лимитом доступных мандатов')] будет 36."
+
+ # Подсказки
+ POWER_BLOC_MAX_PLAYER_MANDATES: "[concept_power_bloc_available_mandate_limit] достигнут"
+ POWER_BLOC_MAX_AI_MANDATES: "ИИ достигает [concept_power_bloc_available_mandate_limit]"
+ POWER_BLOC_ALPBP_DEBUG: "#tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],POWER_BLOC_ALPBP_DEBUG_TT DEBUG#!"
+ POWER_BLOC_ALPBP_DEBUG_TT: "Debug:\nМаксимальное количество мандатов [GetPlayer.MakeScope.ScriptValue('power_bloc_max_mandates_rule_value')]\nОбщий номер мандатов и принципов [GetPlayer.MakeScope.ScriptValue('power_bloc_mandates_plus_principle_levels')]\n num_mandates это [ROOT.GetPowerBloc.GetValue('num_mandates')]"
+ 
+ # Понятия
+ concept_power_bloc_available_mandate_limit: "Лимит доступных мандатов"
+ concept_power_bloc_available_mandate_limit_desc: "Каждый [concept_power_bloc] может накопить до #b [GetPlayer.MakeScope.ScriptValue('power_bloc_max_mandates_rule_value')]#! неиспользованных [Concept('concept_power_bloc_mandate','Мандатов')], размер лимита зависит от того какое количество ячеек [Concept('concept_power_bloc_principle','Принципов')] выбранно в Правилах игры. Достижение этого лимита приостановит [concept_power_bloc_mandate_progress] до тех пор, пока один из [Concept('concept_power_bloc_mandate','Мандатов')] не будет использован.\n\nДля [Concept('concept_power_bloc','Блоков государств')] возглавляемых ИИ, использованные [Concept('concept_power_bloc_mandate','$concept_power_bloc_mandates$')] учитываются в рамках лимита, так как они не заменяют уже выбранные [Concept('concept_power_bloc_principle','$concept_power_bloc_principles$')]."
